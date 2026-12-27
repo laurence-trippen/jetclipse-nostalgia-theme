@@ -1,0 +1,8 @@
+{
+  "name": "Eclipse Nostalgia Classic",
+  "dark": false,
+  "author": "Laurence Trippen",
+  "parentTheme": "JetBrainsLightTheme",
+  "editorScheme": "/theme/intellij_eclipse_nostalgia_theme.xml",
+  "ui": {}
+}

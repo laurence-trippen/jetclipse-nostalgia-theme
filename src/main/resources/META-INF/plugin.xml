@@ -8,5 +8,7 @@
   <extensions defaultExtensionNs="com.intellij">
     <themeProvider id="com.smartelephantapps.intellij-eclipse-nostalgia-theme.light"
                    path="/theme/intellij_eclipse_nostalgia_theme.theme.json"/>
+    <themeProvider id="com.smartelephantapps.intellij-eclipse-nostalgia-theme.classic-light"
+                   path="/theme/intellij_eclipse_nostalgia_theme_classic.theme.json"/>
   </extensions>
 </idea-plugin>
