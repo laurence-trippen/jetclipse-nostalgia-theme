@@ -4,7 +4,19 @@
   "author": "Laurence Trippen",
   "parentTheme": "Islands Light",
   "editorScheme": "/theme/intellij_eclipse_nostalgia_theme.xml",
-  "ui": {},
+  "colors": {
+    "eclipseBlue": "#E0E6F6"
+  },
+  "ui": {
+    "MainWindow.background": "eclipseBlue",
+    "MainMenu.background": "eclipseBlue",
+    "MainToolbar.background": "eclipseBlue",
+    "MainToolbar.inactiveBackground": "eclipseBlue",
+    "MainToolbar.Icon.background": "eclipseBlue",
+    "MainToolbar.Dropdown.background": "eclipseBlue",
+    "StatusBar.background": "eclipseBlue",
+    "ToolWindow.Stripe.background": "eclipseBlue"
+  },
   "icons": {
     "/fileTypes/text.svg": "/theme/icons/eclipse/file_obj.svg",
     "/fileTypes/any_type.svg": "/theme/icons/eclipse/file_obj.svg",

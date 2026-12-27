@@ -7,7 +7,7 @@
     <ul>
       <li><b>Jetclipse Nostalgia</b>: based on the Islands Light theme</li>
       <li><b>Jetclipse Nostalgia Classic</b>: a flat look without islands</li>
-      <li><b>Jetclipse Nostalgia Retro</b>: gray window frames, blue tabs, and compact rows</li>
+      <li><b>Jetclipse Nostalgia Retro</b>: light blue window frames, blue tabs, and compact rows</li>
     </ul>
     <p>All variants share the same editor color scheme and the classic icons for projects, folders, packages, classes, and libraries.</p>
     <p>To switch themes, go to <b>Settings | Appearance &amp; Behavior | Appearance</b>.</p>
