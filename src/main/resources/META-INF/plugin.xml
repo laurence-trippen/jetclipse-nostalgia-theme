@@ -6,7 +6,7 @@
   <depends>com.intellij.modules.platform</depends>
 
   <extensions defaultExtensionNs="com.intellij">
-    <themeProvider id="com.smartelephantapps.intellij-eclipse-nostalgia-theme.dark"
+    <themeProvider id="com.smartelephantapps.intellij-eclipse-nostalgia-theme.light"
                    path="/theme/intellij_eclipse_nostalgia_theme.theme.json"/>
   </extensions>
 </idea-plugin>

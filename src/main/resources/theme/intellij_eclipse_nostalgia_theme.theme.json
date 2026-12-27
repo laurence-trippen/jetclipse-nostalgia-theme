@@ -1,20 +1,8 @@
 {
-  "name": "My Dark",
-  "dark": true,
+  "name": "Eclipse Nostalgia",
+  "dark": false,
   "author": "Laurence Trippen",
-  "parentTheme": "Islands Dark",
-  "editorScheme": "/theme/my_dark.xml",
-  "colors": {
-    "bg": "#1B1B24",
-    "panel": "#24242F",
-    "accent": "#8B7CF6"
-  },
-  "ui": {
-    "MainWindow.background": "bg",
-    "ToolWindow.background": "panel",
-    "Island.borderColor": "panel",
-    "Component.focusColor": "accent",
-    "Button.default.startBackground": "accent",
-    "Button.default.endBackground": "accent"
-  }
+  "parentTheme": "Islands Light",
+  "editorScheme": "/theme/intellij_eclipse_nostalgia_theme.xml",
+  "ui": {}
 }
