@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Combined from Eclipse JDT UI class_obj.svg and abstract_co.svg, EPL-2.0 -->
+<svg width="16" height="16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+
+  <defs
+     id="c_defs4">
+    <linearGradient
+       id="c_linearGradient10798-1-9-3-7-6-8-9-0-9-1">
+      <stop
+         style="stop-color:#4f9e55;stop-opacity:1"
+         offset="0"
+         id="c_stop10800-5-2-1-8-20-6-4-9-8-2" />
+      <stop
+         id="c_stop10806-6-8-5-3-9-24-8-4-3-2"
+         offset="0.5"
+         style="stop-color:#418a4d;stop-opacity:1" />
+      <stop
+         style="stop-color:#91c168;stop-opacity:1"
+         offset="1"
+         id="c_stop10802-1-5-3-0-4-8-4-2-9-2" />
+    </linearGradient>
+    <linearGradient
+       xlink:href="#c_linearGradient10798-1-9-3-7-6-8-9-0-9-1"
+       id="c_linearGradient4293"
+       gradientUnits="userSpaceOnUse"
+       x1="388.63736"
+       y1="478.18777"
+       x2="388.63736"
+       y2="462.11539" />
+  </defs>
+  
+  <g
+     id="c_layer1"
+     style="display:inline"
+     transform="translate(0,-1036.3622)">
+    <g
+       transform="matrix(0.27903303,0,0,0.27903303,-100.53208,912.07901)"
+       style="display:inline"
+       id="c_g11331-3-1-1">
+      <g
+         id="c_g13408-8"
+         style="fill:#737986;fill-opacity:1;stroke:#595e68;stroke-opacity:1" />
+    </g>
+    <g
+       id="c_g3025">
+      <g
+         style="display:inline"
+         id="c_g4193"
+         transform="translate(-1.0452774,-1.9697016)">
+        <g
+           transform="matrix(-1,0,0,1,16.12959,8.0140628)"
+           style="display:inline"
+           id="c_g6124-3-3">
+          <g
+             transform="scale(-1,1)"
+             style="fill:#ffffff;fill-opacity:1;stroke:none"
+             id="c_text6430-2" />
+          <g
+             transform="scale(-1,1)"
+             style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none"
+             id="c_g6438-7">
+            <circle
+               r="8.9586821"
+               cy="468.23718"
+               cx="388.125"
+               style="display:inline;fill:url(#c_linearGradient4293);fill-opacity:1;stroke:#14733c;stroke-width:1.49227178;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+               id="c_path10796-2-6-2"
+               transform="matrix(0.66884336,0,0,0.67139756,-267.18268,722.47026)" />
+            <g
+               transform="scale(0.94400511,1.0593163)"
+               style="fill:#ffffff"
+               id="c_text3782-3" />
+          </g>
+        </g>
+        <path
+           d="m 9.9582435,1043.4532 c -0.2897069,-0.3986 -0.2258257,-0.3177 -0.4712765,-0.5307 -0.2405524,-0.2129 -0.5547364,-0.3192 -0.9425527,-0.3192 -0.5154625,0 -0.927829,0.185 -1.2371006,0.5551 -0.3043689,0.3648 -0.4565517,0.6031 -0.4565489,1.4648 -2.8e-6,0.958 0.1546346,1.3845 0.4639127,1.7799 0.3141807,0.3954 0.8001884,0.593 1.2591915,0.593 0.4590031,0 0.7078193,-0.1439 0.9646439,-0.3422 0.2568246,-0.1983 0.2834574,-0.2 0.5301861,-0.7297 l 2.032379,-0.017 c -0.211101,0.9629 -0.616102,1.6013 -1.215009,2.093 -0.598921,0.4917 -1.401562,0.7374 -2.407928,0.7374 -1.1438303,0 -2.0569271,-0.3724 -2.7392935,-1.1176 -0.6774613,-0.7449 -1.0161905,-1.5264 -1.0161905,-2.8443 0,-1.333 0.3411837,-1.9946 1.0235539,-2.7344 0.6823664,-0.7452 1.6052818,-1.1177 2.7687486,-1.1177 0.9523657,0 1.7083715,0.2129 2.2680175,0.6387 0.564543,0.4205 1.032045,0.9883 1.277509,1.8547 z"
+           style="display:inline;fill:#ffffff;fill-opacity:1;stroke:none"
+           id="c_path3817-0" />
+      </g>
+    </g>
+  </g>
+
+<g transform="translate(9,0)">
+
+  <defs
+     id="a_defs4">
+    <linearGradient
+       id="a_linearGradient3768">
+      <stop
+         style="stop-color:#147a38;stop-opacity:1"
+         offset="0"
+         id="a_stop3770" />
+      <stop
+         style="stop-color:#308a50;stop-opacity:1"
+         offset="1"
+         id="a_stop3772" />
+    </linearGradient>
+    <linearGradient
+       xlink:href="#a_linearGradient3768"
+       id="a_linearGradient3774"
+       x1="6"
+       y1="1051.3622"
+       x2="6"
+       y2="1044.3622"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-2,0)" />
+  </defs>
+  
+  <g
+     id="a_layer1"
+     transform="translate(0,-1044.3622)">
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;fill-opacity:1"
+       d="m 0,1049.3622 0,3 7,0 0,-3 -2,-5 -3,0 z"
+       id="a_path3361" />
+    <path
+       style="fill:url(#a_linearGradient3774);fill-opacity:1;stroke:none"
+       d="m 3,1044.3622 -2,7 1,0 0.59375,-2 1.8125,0 0.59375,2 1,0 -2,-7 -1,0 z m 0.5,2 0.59375,2 -1.1875,0 0.59375,-2 z"
+       id="a_path2995" />
+  </g>
+
+</g>
+</svg>
