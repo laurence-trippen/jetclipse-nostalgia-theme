@@ -1,0 +1,12 @@
+<idea-plugin>
+  <id>com.smartelephantapps.intellij-eclipse-nostalgia-theme</id>
+  <name>IntelliJ Eclipse Nostalgia Theme</name>
+  <vendor>Smart Elephant Apps</vendor>
+  <description>Eclipse-inspired theme for IntelliJ IDEA</description>
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="com.smartelephantapps.intellij-eclipse-nostalgia-theme.dark"
+                   path="/theme/intellij_eclipse_nostalgia_theme.theme.json"/>
+  </extensions>
+</idea-plugin>

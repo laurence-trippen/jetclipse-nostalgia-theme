@@ -1,0 +1,20 @@
+{
+  "name": "My Dark",
+  "dark": true,
+  "author": "Laurence Trippen",
+  "parentTheme": "Islands Dark",
+  "editorScheme": "/theme/my_dark.xml",
+  "colors": {
+    "bg": "#1B1B24",
+    "panel": "#24242F",
+    "accent": "#8B7CF6"
+  },
+  "ui": {
+    "MainWindow.background": "bg",
+    "ToolWindow.background": "panel",
+    "Island.borderColor": "panel",
+    "Component.focusColor": "accent",
+    "Button.default.startBackground": "accent",
+    "Button.default.endBackground": "accent"
+  }
+}
