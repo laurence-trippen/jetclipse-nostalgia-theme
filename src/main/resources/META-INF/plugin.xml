@@ -1,16 +1,33 @@
 <idea-plugin>
-  <id>com.smartelephantapps.intellij-eclipse-nostalgia-theme</id>
-  <name>IntelliJ Eclipse Nostalgia Theme</name>
+  <id>com.smartelephantapps.jetclipse-nostalgia</id>
+  <name>Jetclipse Nostalgia</name>
   <vendor>Smart Elephant Apps</vendor>
-  <description>Eclipse-inspired theme for IntelliJ IDEA</description>
+  <description><![CDATA[
+    <p>Light themes inspired by the classic look of the Eclipse IDE, with its familiar editor colors and file icons.</p>
+    <ul>
+      <li><b>Jetclipse Nostalgia</b>: based on the Islands Light theme</li>
+      <li><b>Jetclipse Nostalgia Classic</b>: a flat look without islands</li>
+      <li><b>Jetclipse Nostalgia Retro</b>: gray window frames, blue tabs, and compact rows</li>
+    </ul>
+    <p>All variants share the same editor color scheme and the classic icons for projects, folders, packages, classes, and libraries.</p>
+    <p>To switch themes, go to <b>Settings | Appearance &amp; Behavior | Appearance</b>.</p>
+    <p>Icons and editor colors are derived from the Eclipse Platform and Eclipse JDT projects, licensed under the
+    <a href="https://www.eclipse.org/legal/epl-2.0/">Eclipse Public License 2.0</a>.</p>
+    <p>This plugin is not affiliated with or endorsed by the Eclipse Foundation. Eclipse is a trademark of the Eclipse Foundation.</p>
+  ]]></description>
+  <change-notes><![CDATA[
+    <ul>
+      <li>Initial release with three light themes, an editor color scheme, and classic file icons</li>
+    </ul>
+  ]]></change-notes>
   <depends>com.intellij.modules.platform</depends>
 
   <extensions defaultExtensionNs="com.intellij">
-    <themeProvider id="com.smartelephantapps.intellij-eclipse-nostalgia-theme.light"
+    <themeProvider id="com.smartelephantapps.jetclipse-nostalgia.light"
                    path="/theme/intellij_eclipse_nostalgia_theme.theme.json"/>
-    <themeProvider id="com.smartelephantapps.intellij-eclipse-nostalgia-theme.classic-light"
+    <themeProvider id="com.smartelephantapps.jetclipse-nostalgia.classic-light"
                    path="/theme/intellij_eclipse_nostalgia_theme_classic.theme.json"/>
-    <themeProvider id="com.smartelephantapps.intellij-eclipse-nostalgia-theme.retro-light"
+    <themeProvider id="com.smartelephantapps.jetclipse-nostalgia.retro-light"
                    path="/theme/intellij_eclipse_nostalgia_theme_retro.theme.json"/>
   </extensions>
 </idea-plugin>
